@@ -96,6 +96,11 @@
   },
   {
     "namespace": "shudnal",
+    "name": "LongshipUpgrades",
+    "version": "1.0.24"
+  },
+  {
+    "namespace": "shudnal",
     "name": "MyLittleUI",
     "version": "1.2.35"
   },
@@ -161,11 +166,6 @@
   {
     "namespace": "shudnal",
     "name": "TradersExtended",
-    "version": "2.0.6"
-  },
-  {
-    "namespace": "shudnal",
-    "name": "LongshipUpgrades",
     "version": "2.0.6"
   },
   {
