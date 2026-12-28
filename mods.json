@@ -34,7 +34,7 @@
   {
     "namespace": "MidnightMods",
     "name": "CommunityPatchExtras",
-    "version": "0.7.0"
+    "version": "0.7.1"
   },
   {
     "namespace": "shudnal",
@@ -177,12 +177,12 @@
   {
     "namespace": "MidnightMods",
     "name": "ValheimArmory",
-    "version": "1.39.0"
+    "version": "1.39.1"
   },
   {
     "namespace": "MidnightMods",
     "name": "ValheimCommunityPatch",
-    "version": "0.52.2"
+    "version": "0.53.0"
   },
   {
     "namespace": "Voxheim",
