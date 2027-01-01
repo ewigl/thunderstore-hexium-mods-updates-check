@@ -1,5 +1,10 @@
 [
   {
+    "namespace": "aetuss",
+    "name": "BetterEnemyAI",
+    "version": "1.5.6"
+  },
+  {
     "namespace": "MidnightMods",
     "name": "AchievementEnabler",
     "version": "0.5.2"
