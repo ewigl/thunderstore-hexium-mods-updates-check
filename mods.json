@@ -1,17 +1,5 @@
 [
   {
-    "namespace": "Azumatt",
-    "name": "NoHoeDust",
-    "version": "1.0.7",
-    "site": "hexium.gg"
-  },
-  {
-    "namespace": "Azumatt",
-    "name": "NoCultivatorDust",
-    "version": "1.0.7",
-    "site": "hexium.gg"
-  },
-  {
     "namespace": "MidnightMods",
     "name": "AchievementEnabler",
     "version": "0.5.2"
@@ -101,6 +89,11 @@
     "version": "1.16.0"
   },
   {
+    "namespace": "MidnightMods",
+    "name": "ImpactfulSkills",
+    "version": "0.31.0"
+  },
+  {
     "namespace": "Smoothbrain",
     "name": "Jewelcrafting",
     "version": "2.0.11",
@@ -124,6 +117,18 @@
   {
     "namespace": "Azumatt",
     "name": "NoBuildDust",
+    "version": "1.0.7",
+    "site": "hexium.gg"
+  },
+  {
+    "namespace": "Azumatt",
+    "name": "NoCultivatorDust",
+    "version": "1.0.7",
+    "site": "hexium.gg"
+  },
+  {
+    "namespace": "Azumatt",
+    "name": "NoHoeDust",
     "version": "1.0.7",
     "site": "hexium.gg"
   },
@@ -165,6 +170,11 @@
     "version": "1.0.11"
   },
   {
+    "namespace": "MidnightMods",
+    "name": "StarLevelSystem",
+    "version": "1.38.1"
+  },
+  {
     "namespace": "Ivvty",
     "name": "SteadyFrame",
     "version": "1.5.2"
@@ -195,16 +205,6 @@
     "namespace": "MidnightMods",
     "name": "ValheimArmory",
     "version": "1.39.1"
-  },
-  {
-    "namespace": "MidnightMods",
-    "name": "StarLevelSystem",
-    "version": "1.38.1"
-  },
-  {
-    "namespace": "MidnightMods",
-    "name": "ImpactfulSkills",
-    "version": "0.31.0"
   },
   {
     "namespace": "MidnightMods",
